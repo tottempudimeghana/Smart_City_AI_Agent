@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+```
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>SmartCity AI Command Center</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+```
+
+</head>
+
+<body>
+
+<div class="app">
+
+```
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+    <div class="brand">
+
+        <div class="brand-icon">
+            🏙️
+        </div>
+
+
+        <div>
+
+            <h2>SMARTCITY</h2>
+
+            <span>
+                AI COMMAND CENTER
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="online-status">
+
+
+        <div class="pulse"></div>
+
+
+        <div>
+
+            <strong>
+                AI AGENT ONLINE
+            </strong>
+
+
+            <small>
+                System operational
+            </small>
+
+        </div>
+
+
+    </div>
+
+
+    <nav>
+
+
+        <div class="nav-item active">
+
+            <span>◈</span>
+
+            Command Center
+
+        </div>
+
+
+        <div class="nav-item">
+
+            <span>⚠</span>
+
+            Active Incidents
+
+        </div>
+
+
+        <div class="nav-item">
+
+            <span>▦</span>
+
+            City Analytics
+
+        </div>
+
+
+        <div class="nav-item">
+
+            <span>⚙</span>
+
+            Departments
+
+        </div>
+
+
+    </nav>
+
+
+    <div class="city-status">
+
+
+        <p>
+            CITY SYSTEM STATUS
+        </p>
+
+
+        <div class="status-row">
+
+            <span>
+                Traffic Network
+            </span>
+
+
+            <b class="green">
+                ● ONLINE
+            </b>
+
+        </div>
+
+
+        <div class="status-row">
+
+            <span>
+                Water Supply
+            </span>
+
+
+            <b class="green">
+                ● ONLINE
+            </b>
+
+        </div>
+
+
+        <div class="status-row">
+
+            <span>
+                Waste Management
+            </span>
+
+
+            <b class="green">
+                ● ONLINE
+            </b>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="sidebar-footer">
+
+
+        <span>⚡</span>
+
+
+        <div>
+
+            <strong>
+                Powered by AI
+            </strong>
+
+
+            <small>
+                Smart City Intelligence
+            </small>
+
+        </div>
+
+
+    </div>
+
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+
+
+<main class="main">
+
+
+    <header class="topbar">
+
+
+        <div>
+
+
+            <p class="top-label">
+
+                MUNICIPAL INTELLIGENCE PLATFORM
+
+            </p>
+
+
+            <h1>
+
+                City Command Center
+
+            </h1>
+
+
+            <p class="top-subtitle">
+
+                Monitor. Analyze. Resolve.
+
+            </p>
+
+
+        </div>
+
+
+        <div class="top-right">
+
+
+            <div class="live-time">
+
+                <span class="live-dot"></span>
+
+                LIVE MONITORING
+
+            </div>
+
+
+            <div class="profile">
+
+
+                👤
+
+
+                <div>
+
+                    <strong>
+                        City Administrator
+                    </strong>
+
+
+                    <small>
+                        Control Access
+                    </small>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </header>
+
+
+    <!-- COMMAND CENTER -->
+
+
+    <section class="command-grid">
+
+
+        <!-- AI AGENT -->
+
+
+        <div class="agent-panel">
+
+
+            <div class="panel-header">
+
+
+                <div>
+
+
+                    <span class="section-tag">
+
+                        AI AGENT
+
+                    </span>
+
+
+                    <h2>
+
+                        Tell me what is happening
+                        in your city.
+
+                    </h2>
+
+
+                </div>
+
+
+                <div class="brain">
+
+                    🧠
+
+                </div>
+
+
+            </div>
+
+
+            <p class="agent-description">
+
+
+                I will analyze the complaint,
+
+                detect the priority,
+
+                identify the responsible department,
+
+                and recommend the next action.
+
+
+            </p>
+
+
+            <input
+
+                type="text"
+
+                id="citizen_name"
+
+                placeholder="Citizen name"
+
+
+            >
+
+
+            <textarea
+
+                id="complaint"
+
+                placeholder="Describe the problem happening in your city..."
+
+
+            ></textarea>
+
+
+            <button
+
+                onclick="analyzeComplaint()"
+
+
+            >
+
+
+                <span>
+
+                    ⚡
+
+                </span>
+
+
+                ANALYZE WITH AI
+
+
+                <span>
+
+                    →
+
+                </span>
+
+
+            </button>
+
+
+            <div class="agent-capabilities">
+
+
+                <span>
+
+                    ✓ Category Detection
+
+                </span>
+
+
+                <span>
+
+                    ✓ Priority Analysis
+
+                </span>
+
+
+                <span>
+
+                    ✓ Department Routing
+
+                </span>
+
+
+            </div>
+
+
+        </div>
+
+
+        <!-- CITY MAP -->
+
+
+        <div class="map-panel">
+
+
+            <div class="map-header">
+
+
+                <div>
+
+
+                    <span class="section-tag">
+
+                        LIVE CITY VIEW
+
+                    </span>
+
+
+                    <h2>
+
+                        Incident Intelligence Map
+
+                    </h2>
+
+
+                </div>
+
+
+                <div class="map-live">
+
+
+                    <span></span>
+
+                    LIVE
+
+
+                </div>
+
+
+            </div>
+
+
+            <div class="city-map">
+
+
+                <div class="road road-1"></div>
+
+
+                <div class="road road-2"></div>
+
+
+                <div class="road road-3"></div>
+
+
+                <div class="road road-4"></div>
+
+
+                <div class="zone zone-1">
+
+                    CENTRAL
+
+                </div>
+
+
+                <div class="zone zone-2">
+
+                    NORTH
+
+                </div>
+
+
+                <div class="zone zone-3">
+
+                    EAST
+
+                </div>
+
+
+                <div class="zone zone-4">
+
+                    WEST
+
+                </div>
+
+
+                <div class="marker critical-marker">
+
+
+                    <div class="marker-pulse"></div>
+
+
+                    🔴
+
+
+                </div>
+
+
+                <div class="marker high-marker">
+
+
+                    <div class="marker-pulse"></div>
+
+
+                    🟠
+
+
+                </div>
+
+
+                <div class="marker normal-marker">
+
+
+                    <div class="marker-pulse"></div>
+
+
+                    🟢
+
+
+                </div>
+
+
+                <div class="map-center">
+
+                    🏙️
+
+                </div>
+
+
+            </div>
+
+
+            <div class="map-legend">
+
+
+                <span>
+
+                    🔴 Critical
+
+                </span>
+
+
+                <span>
+
+                    🟠 High Priority
+
+                </span>
+
+
+                <span>
+
+                    🟢 Normal
+
+                </span>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <!-- AI RESULT -->
+
+
+    <div id="result"></div>
+
+
+    <!-- DASHBOARD INSIGHTS -->
+
+
+    <section class="insights">
+
+
+        <div class="insight-card">
+
+
+            <span class="insight-icon">
+
+                📊
+
+            </span>
+
+
+            <div>
+
+
+                <small>
+
+                    TOTAL INCIDENTS
+
+                </small>
+
+
+                <h2 id="total-incidents">
+
+                    0
+
+                </h2>
+
+
+                <p>
+
+                    Awaiting analysis
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+        <div class="insight-card danger">
+
+
+            <span class="insight-icon">
+
+                🚨
+
+            </span>
+
+
+            <div>
+
+
+                <small>
+
+                    CRITICAL ALERTS
+
+                </small>
+
+
+                <h2 id="critical-alerts">
+
+                    0
+
+                </h2>
+
+
+                <p>
+
+                    Immediate attention
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+        <div class="insight-card warning">
+
+
+            <span class="insight-icon">
+
+                ⚙️
+
+            </span>
+
+
+            <div>
+
+
+                <small>
+
+                    ACTIVE OPERATIONS
+
+                </small>
+
+
+                <h2 id="active-operations">
+
+                    0
+
+                </h2>
+
+
+                <p>
+
+                    Departments engaged
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+        <div class="insight-card success">
+
+
+            <span class="insight-icon">
+
+                ✓
+
+            </span>
+
+
+            <div>
+
+
+                <small>
+
+                    RESOLVED
+
+                </small>
+
+
+                <h2 id="resolved-complaints">
+
+                    0
+
+                </h2>
+
+
+                <p>
+
+                    Successfully handled
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <footer>
+
+
+        SMARTCITY AI COMMAND CENTER
+
+
+        <span>•</span>
+
+
+        REAL-TIME MUNICIPAL INTELLIGENCE
+
+
+    </footer>
+
+
+</main>
+```
+
+</div>
+
+<script
+
+    src="{{ url_for('static', filename='script.js') }}"
+
+></script>
+
+</body>
+
+</html>
