@@ -1,32 +1,108 @@
-# 🏙️ SmartCity AI Agent
+# 🏙️ Smart City AI Agent
 
-### AI-Powered Smart City Complaint & Resource Management System
+An AI-powered Smart City Complaint and Resource Management web application built using Python and Flask.
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
-![Flask](https://img.shields.io/badge/Flask-Backend-black?style=for-the-badge&logo=flask)
-![SQLite](https://img.shields.io/badge/SQLite-Database-blue?style=for-the-badge&logo=sqlite)
-![AI Agent](https://img.shields.io/badge/AI-Agent-purple?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+## 📌 Project Overview
+
+The **Smart City AI Agent** analyzes citizen complaints and automatically identifies the complaint category, priority, responsible department, location, and recommended action.
+
+The system also generates a unique complaint ID and stores complaint details for tracking and reporting.
 
 ---
 
-## 🌆 Overview
+## 🚀 Features
 
-**SmartCity AI Agent** is an intelligent AI-powered complaint and resource management system designed to help cities analyze and manage citizen complaints efficiently.
+- 📝 Submit citizen complaints
+- 🤖 AI-based complaint analysis
+- 🗂️ Category detection
+- 🚨 Priority detection
+- 🏢 Department assignment
+- 📍 Location detection
+- ⚡ Recommended action
+- 🆔 Unique complaint ID
+- 🗄️ SQLite database storage
+- 📊 Complaint reports
 
-The agent takes a natural-language citizen complaint and automatically:
+---
 
-- 🗂️ Detects the complaint category
-- 🚨 Determines the priority
-- 🏢 Assigns the responsible department
-- 📍 Detects the reported location
-- 🤖 Generates an AI-based analysis
-- ⚡ Recommends the next action
-- 🆔 Generates a unique complaint ID
-- 🗄️ Stores complaint information
-- 📊 Supports city-level reporting
+## 🛠 Technologies Used
 
-The goal is to transform unstructured citizen complaints into **structured and actionable municipal intelligence**.
+- Python
+- Flask
+- SQLite
+- Pandas
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## 📂 Project Structure
+
+```text
+Smart_City_AI_Agent/
+│
+├── app.py
+├── ai_agent.py
+├── database.py
+├── report_generator.py
+├── requirements.txt
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
+```
+
+---
+
+## ▶️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/tottempudimeghana/Smart_City_AI_Agent.git
+```
+
+Go to the project folder:
+
+```bash
+cd Smart_City_AI_Agent
+```
+
+Create virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate:
+
+```bash
+venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python app.py
+```
+
+Open:
+
+```text
+http://127.0.0.1:5000
+```
 
 ---
 
@@ -34,21 +110,59 @@ The goal is to transform unstructured citizen complaints into **structured and a
 
 ```text
 Citizen Complaint
-        ↓
-AI Complaint Analysis
-        ↓
-Category Detection
-        ↓
-Priority Detection
-        ↓
+       ↓
+Complaint Analysis
+       ↓
+Category & Priority Detection
+       ↓
 Department Assignment
-        ↓
+       ↓
 Location Detection
-        ↓
+       ↓
 Recommended Action
-        ↓
-Complaint ID
-        ↓
+       ↓
 Database Storage
-        ↓
+       ↓
 City Reports
+```
+
+---
+
+## 📊 Output
+
+The application provides:
+
+- Complaint Category
+- Priority Level
+- Department
+- Location
+- Recommended Action
+- Complaint ID
+- Complaint Status
+
+---
+
+## 📷 Screenshots
+
+Add screenshots of the application here.
+
+---
+
+## 👩‍💻 Author
+
+**Meghana Tottempudi**
+
+B.Tech – Computer Science and Engineering (Data Science)
+
+GitHub: https://github.com/tottempudimeghana
+
+---
+
+## 🔮 Future Enhancements
+
+- Multilingual complaint support
+- Voice-based complaints
+- GPS location detection
+- Real-time complaint tracking
+- Admin dashboard
+- AI-powered city analytics
