@@ -1,36 +1,36 @@
-# 🏙️ UrbanPulse AI
+# 🏙️ SmartCity AI Agent
 
-### Smart City Complaint & Resource Management Agent
+### AI-Powered Smart City Complaint & Resource Management System
 
-<p align="center">
-
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" alt="Python">
-
-  <img src="https://img.shields.io/badge/Flask-Web%20Framework-black?style=for-the-badge&logo=flask" alt="Flask">
-
-  <img src="https://img.shields.io/badge/SQLite-Database-blue?style=for-the-badge&logo=sqlite" alt="SQLite">
-
-  <img src="https://img.shields.io/badge/AI-Agent-Intelligent%20Automation-purple?style=for-the-badge" alt="AI Agent">
-
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Status">
-
-</p>
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Flask](https://img.shields.io/badge/Flask-Backend-black?style=for-the-badge&logo=flask)
+![SQLite](https://img.shields.io/badge/SQLite-Database-blue?style=for-the-badge&logo=sqlite)
+![AI Agent](https://img.shields.io/badge/AI-Agent-purple?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
 ---
 
-## 🌆 Project Overview
+## 🌆 Overview
 
-**UrbanPulse AI** is an intelligent Smart City Complaint & Resource Management Agent designed to analyze citizen complaints and assist municipal authorities in handling city-related issues efficiently.
+**SmartCity AI Agent** is an intelligent AI-powered complaint and resource management system designed to help cities analyze and manage citizen complaints efficiently.
 
-The AI Agent receives a citizen complaint, analyzes the problem, identifies its category and priority, determines the responsible department, extracts the reported location, recommends an appropriate action, and stores the complaint for future tracking and reporting.
+The agent takes a natural-language citizen complaint and automatically:
 
-The system focuses on transforming unstructured citizen complaints into structured and actionable municipal intelligence.
+- 🗂️ Detects the complaint category
+- 🚨 Determines the priority
+- 🏢 Assigns the responsible department
+- 📍 Detects the reported location
+- 🤖 Generates an AI-based analysis
+- ⚡ Recommends the next action
+- 🆔 Generates a unique complaint ID
+- 🗄️ Stores complaint information
+- 📊 Supports city-level reporting
+
+The goal is to transform unstructured citizen complaints into **structured and actionable municipal intelligence**.
 
 ---
 
-## 🤖 What Does the AI Agent Do?
-
-The UrbanPulse AI Agent performs the following operations:
+## 🤖 AI Agent Workflow
 
 ```text
 Citizen Complaint
@@ -43,12 +43,12 @@ Priority Detection
         ↓
 Department Assignment
         ↓
-Location Extraction
+Location Detection
         ↓
 Recommended Action
         ↓
-Complaint ID Generation
+Complaint ID
         ↓
 Database Storage
         ↓
-City Reporting
+City Reports
